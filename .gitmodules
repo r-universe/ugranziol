@@ -4,7 +4,7 @@
 	branch = HEAD
 [submodule "MoPlot"]
 	path = MoPlot
-	url = https://github.com/cran/MoPlot
+	url = https://github.com/ugranziol/moplot
 [submodule "appRiori"]
 	path = appRiori
 	url = https://github.com/ugranziol/appriori
